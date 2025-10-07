@@ -1,0 +1,20 @@
+# 忽略 Visual Studio 暫存資料
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# 忽略編譯輸出
+*.dll
+*.exe
+*.pdb
+*.cache
+
+# 忽略臨時檔
+*.log
+*.tmp
+*.db
+
+# 忽略設定檔（如果不想上傳）
+appsettings.Development.json
